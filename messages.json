@@ -3,6 +3,121 @@
   "product": "com.zick.editkit.panel",
   "messages": [
     {
+      "id": "editkit-206-actualizacion",
+      "revision": 1,
+      "priority": "normal",
+      "publishedAt": "2026-12-27T16:36:51Z",
+      "startsAt": "2026-12-27T16:36:51Z",
+      "expiresAt": "2027-03-22T16:36:51Z",
+      "minVersion": "1.0.20",
+      "maxVersion": "2.0.5",
+      "hosts": [
+        "AEFT"
+      ],
+      "title": {
+        "es": "EDITKIT 2.0.6 · Novedades",
+        "en": "EDITKIT 2.0.6 · What’s new",
+        "pt-BR": "EDITKIT 2.0.6 · Novidades",
+        "fr": "EDITKIT 2.0.6 · Nouveautés",
+        "de": "EDITKIT 2.0.6 · Neuigkeiten",
+        "it": "EDITKIT 2.0.6 · Novità"
+      },
+      "body": {
+        "es": "EDITKIT 2.0.6 ya está disponible. Revisa las novedades y actualiza desde Ajustes, sección Versión.",
+        "en": "EDITKIT 2.0.6 is available. See what’s new and update from Settings, under Version.",
+        "pt-BR": "EDITKIT 2.0.6 está disponível. Veja as novidades e atualize em Configurações, na seção Versão.",
+        "fr": "EDITKIT 2.0.6 est disponible. Découvrez les nouveautés et mettez à jour dans Paramètres, section Version.",
+        "de": "EDITKIT 2.0.6 ist verfügbar. Sieh dir die Neuerungen an und aktualisiere unter Einstellungen im Bereich Version.",
+        "it": "EDITKIT 2.0.6 è disponibile. Scopri le novità e aggiorna da Impostazioni, sezione Versione."
+      },
+      "pages": [
+        {
+          "title": {
+            "es": "TextIt · Anima letras, palabras o líneas",
+            "en": "TextIt · Animate letters, words or lines",
+            "pt-BR": "TextIt · Anime letras, palavras ou linhas",
+            "fr": "TextIt · Animez les lettres, les mots ou les lignes",
+            "de": "TextIt · Buchstaben, Wörter oder Zeilen animieren",
+            "it": "TextIt · Anima lettere, parole o righe"
+          },
+          "blocks": [
+            {
+              "type": "image",
+              "image": {
+                "url": "https://raw.githubusercontent.com/zickfx/editkit-updates/main/assets/news/editkit-2.0.6-TextIt.png",
+                "alt": {
+                  "es": "Anima letras, palabras o líneas",
+                  "en": "Animate letters, words or lines",
+                  "pt-BR": "Anime letras, palavras ou linhas",
+                  "fr": "Animez les lettres, les mots ou les lignes",
+                  "de": "Buchstaben, Wörter oder Zeilen animieren",
+                  "it": "Anima lettere, parole o righe"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "type": "text",
+                  "text": {
+                    "es": "Ajusta la entrada, pausa la vista previa y aplica la animación a varias capas de texto en After Effects.",
+                    "en": "Adjust the entrance, pause the preview and apply the animation to several text layers in After Effects.",
+                    "pt-BR": "Ajuste a entrada, pause a prévia e aplique a animação a várias camadas de texto no After Effects.",
+                    "fr": "Réglez l’entrée, mettez l’aperçu en pause et appliquez l’animation à plusieurs calques de texte dans After Effects.",
+                    "de": "Passe den Einstieg an, pausiere die Vorschau und wende die Animation in After Effects auf mehrere Textebenen an.",
+                    "it": "Regola l’entrata, metti in pausa l’anteprima e applica l’animazione a più livelli di testo in After Effects."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "CaptionIt · Ajusta cada palabra con marcadores",
+            "en": "CaptionIt · Time each word with markers",
+            "pt-BR": "CaptionIt · Ajuste cada palavra com marcadores",
+            "fr": "CaptionIt · Calez chaque mot avec des repères",
+            "de": "CaptionIt · Jedes Wort mit Marken ausrichten",
+            "it": "CaptionIt · Sincronizza ogni parola con i marcatori"
+          },
+          "blocks": [
+            {
+              "type": "image",
+              "image": {
+                "url": "https://raw.githubusercontent.com/zickfx/editkit-updates/main/assets/news/editkit-2.0.6-CaptionIt.png",
+                "alt": {
+                  "es": "Ajusta cada palabra con marcadores",
+                  "en": "Time each word with markers",
+                  "pt-BR": "Ajuste cada palavra com marcadores",
+                  "fr": "Calez chaque mot avec des repères",
+                  "de": "Jedes Wort mit Marken ausrichten",
+                  "it": "Sincronizza ogni parola con i marcatori"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "type": "text",
+                  "text": {
+                    "es": "Combina varias capas de audio o precomposiciones. En Retoque, usa Dividir aquí para conservar los tiempos editados. Antes de un corte nativo, pulsa Guardar tiempos.",
+                    "en": "Combine audio layers or precomps. In Retouch, use Split here to keep edited timings. Save timings before using the native split command.",
+                    "pt-BR": "Combine camadas de áudio ou pré-composições. Divida a camada no painel de retoque para manter os tempos editados. Salve os tempos antes do corte nativo.",
+                    "fr": "Combinez des calques audio ou des précompositions. Scindez le calque depuis le panneau de retouche pour conserver le calage. Enregistrez les temps avant une coupe native.",
+                    "de": "Kombiniere Audioebenen oder Unterkompositionen. Teile die Ebene im Bearbeitungsfenster, um die Zeiten zu erhalten. Speichere sie vor dem Teilen in After Effects.",
+                    "it": "Combina livelli audio o precomposizioni. Dividi il livello dal pannello di ritocco per conservare i tempi modificati. Salvali prima del taglio nativo."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "editkit-203-actualizacion",
       "revision": 1,
       "priority": "normal",
