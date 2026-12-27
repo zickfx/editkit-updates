@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "com.zick.editkit.panel",
   "channel": "stable",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "draft": false,
   "minimumUpdater": "1.0.0",
-  "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.5/EDITKIT-2.0.5.zip",
-  "sha256": "05f53f3f945c59348d98fda162b036d6337e2d4d9a87f37558d269da03c10033",
+  "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.6/EDITKIT-2.0.6.zip",
+  "sha256": "83f719b646d32802ae7cc1ba1ef231d3e50cf157e227bd4202edb4d100c025a5",
   "package": {
-    "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.5/EDITKIT-2.0.5.zip",
-    "bytes": 12703097,
-    "sha256": "05f53f3f945c59348d98fda162b036d6337e2d4d9a87f37558d269da03c10033"
+    "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.6/EDITKIT-2.0.6.zip",
+    "bytes": 12737476,
+    "sha256": "83f719b646d32802ae7cc1ba1ef231d3e50cf157e227bd4202edb4d100c025a5"
   },
   "releaseNotes": {
-    "es": "BeatIt vuelve a añadir los marcadores de ritmo después de analizar el audio en After Effects. Los marcadores existentes se conservan.",
-    "en": "BeatIt now adds beat markers again after analyzing audio in After Effects. Existing markers are preserved.",
-    "pt-BR": "O BeatIt voltou a adicionar marcadores de batida após analisar o áudio no After Effects. Os marcadores existentes são preservados.",
-    "fr": "BeatIt ajoute de nouveau les repères de rythme après avoir analysé l’audio dans After Effects. Les repères existants sont conservés.",
-    "de": "BeatIt fügt nach der Audioanalyse in After Effects wieder Beat-Marken hinzu. Vorhandene Marken bleiben erhalten.",
-    "it": "BeatIt aggiunge di nuovo i marcatori del ritmo dopo aver analizzato l’audio in After Effects. I marcatori esistenti vengono conservati."
+    "es": "TextIt anima tus textos. CaptionIt combina varias capas de audio y permite ajustar cada palabra con marcadores.",
+    "en": "Animate text with TextIt. CaptionIt combines audio layers and lets you time each word with markers.",
+    "pt-BR": "Anime textos com TextIt. O CaptionIt combina camadas de áudio e ajusta cada palavra com marcadores.",
+    "fr": "Animez vos textes avec TextIt. CaptionIt combine les calques audio et permet de caler chaque mot avec des repères.",
+    "de": "TextIt animiert Texte. CaptionIt kombiniert Audioebenen und steuert einzelne Wörter mit Marken.",
+    "it": "Anima il testo con TextIt. CaptionIt combina livelli audio e sincronizza ogni parola con i marcatori."
   },
   "releasePage": "https://zickfx.com/b/editkit/"
 }
