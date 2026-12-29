@@ -3,6 +3,121 @@
   "product": "com.zick.editkit.panel",
   "messages": [
     {
+      "id": "editkit-207-actualizacion",
+      "revision": 1,
+      "priority": "normal",
+      "publishedAt": "2026-12-28T23:51:25Z",
+      "startsAt": "2026-12-28T23:51:25Z",
+      "expiresAt": "2027-03-23T23:51:25Z",
+      "minVersion": "1.0.20",
+      "maxVersion": "2.0.6",
+      "hosts": [
+        "AEFT"
+      ],
+      "title": {
+        "es": "EDITKIT 2.0.7 · Ver novedades",
+        "en": "EDITKIT 2.0.7 · See what’s new",
+        "pt-BR": "EDITKIT 2.0.7 · Ver novidades",
+        "fr": "EDITKIT 2.0.7 · Voir les nouveautés",
+        "de": "EDITKIT 2.0.7 · Neuigkeiten ansehen",
+        "it": "EDITKIT 2.0.7 · Vedi novità"
+      },
+      "body": {
+        "es": "EDITKIT 2.0.7 ya está disponible. Revisa las novedades y actualiza desde Ajustes, sección Versión.",
+        "en": "EDITKIT 2.0.7 is available. See what’s new and update from Settings, under Version.",
+        "pt-BR": "EDITKIT 2.0.7 está disponível. Veja as novidades e atualize em Configurações, na seção Versão.",
+        "fr": "EDITKIT 2.0.7 est disponible. Découvrez les nouveautés et mettez à jour dans Paramètres, section Version.",
+        "de": "EDITKIT 2.0.7 ist verfügbar. Sieh dir die Neuerungen an und aktualisiere unter Einstellungen im Bereich Version.",
+        "it": "EDITKIT 2.0.7 è disponibile. Scopri le novità e aggiorna da Impostazioni, sezione Versione."
+      },
+      "pages": [
+        {
+          "title": {
+            "es": "TextIt · Entrada y salida independientes",
+            "en": "TextIt · Independent entrance and exit",
+            "pt-BR": "TextIt · Entrada e saída independentes",
+            "fr": "TextIt · Entrée et sortie indépendantes",
+            "de": "TextIt · Ein- und Ausblendung getrennt",
+            "it": "TextIt · Entrata e uscita indipendenti"
+          },
+          "blocks": [
+            {
+              "type": "image",
+              "image": {
+                "url": "https://raw.githubusercontent.com/zickfx/editkit-updates/main/assets/news/editkit-2.0.7-TextIt.png",
+                "alt": {
+                  "es": "Entrada y salida independientes",
+                  "en": "Independent entrance and exit",
+                  "pt-BR": "Entrada e saída independentes",
+                  "fr": "Entrée et sortie indépendantes",
+                  "de": "Ein- und Ausblendung getrennt",
+                  "it": "Entrata e uscita indipendenti"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "type": "text",
+                  "text": {
+                    "es": "Personaliza cada fase y ajusta su duración con marcadores, incluso en varias capas.",
+                    "en": "Customize each phase and adjust its duration with markers across multiple layers.",
+                    "pt-BR": "Personalize cada fase e ajuste sua duração com marcadores em várias camadas.",
+                    "fr": "Personnalisez chaque phase et ajustez sa durée avec des repères sur plusieurs calques.",
+                    "de": "Passe jede Phase an und steuere ihre Dauer mit Marken auf mehreren Ebenen.",
+                    "it": "Personalizza ogni fase e regola la durata con i marcatori su più livelli."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Claves a marcadores · Controla claves con marcadores",
+            "en": "Keys to markers · Control keys with markers",
+            "pt-BR": "Quadros-chave para marcadores · Controle quadros-chave com marcadores",
+            "fr": "Clés vers repères · Contrôlez les clés avec des repères",
+            "de": "Keyframes zu Marken · Keyframes mit Marken steuern",
+            "it": "Chiavi a marcatori · Controlla le chiavi con marcatori"
+          },
+          "blocks": [
+            {
+              "type": "image",
+              "image": {
+                "url": "https://raw.githubusercontent.com/zickfx/editkit-updates/main/assets/news/editkit-2.0.7-Claves-a-marcadores.png",
+                "alt": {
+                  "es": "Controla claves con marcadores",
+                  "en": "Control keys with markers",
+                  "pt-BR": "Controle quadros-chave com marcadores",
+                  "fr": "Contrôlez les clés avec des repères",
+                  "de": "Keyframes mit Marken steuern",
+                  "it": "Controlla le chiavi con marcatori"
+                }
+              }
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "type": "text",
+                  "text": {
+                    "es": "Vincula propiedades animadas y cambia su ritmo moviendo marcadores. Función experimental.",
+                    "en": "Link animated properties and retime them by moving markers. Experimental feature.",
+                    "pt-BR": "Vincule propriedades animadas e altere seu ritmo movendo marcadores. Recurso experimental.",
+                    "fr": "Liez les propriétés animées et changez leur rythme en déplaçant les repères. Fonction expérimentale.",
+                    "de": "Verknüpfe animierte Eigenschaften und ändere ihr Timing mit Marken. Experimentelle Funktion.",
+                    "it": "Collega le proprietà animate e modifica il ritmo spostando i marcatori. Funzione sperimentale."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "editkit-206-actualizacion",
       "revision": 1,
       "priority": "normal",
