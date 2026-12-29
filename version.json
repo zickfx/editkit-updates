@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "com.zick.editkit.panel",
   "channel": "stable",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "draft": false,
   "minimumUpdater": "1.0.0",
-  "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.6/EDITKIT-2.0.6.zip",
-  "sha256": "83f719b646d32802ae7cc1ba1ef231d3e50cf157e227bd4202edb4d100c025a5",
+  "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.7/EDITKIT-2.0.7.zip",
+  "sha256": "033e182c966bb74238469f838127f7cf3c8d6fd8d830074de2227cc9252f563c",
   "package": {
-    "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.6/EDITKIT-2.0.6.zip",
-    "bytes": 12737476,
-    "sha256": "83f719b646d32802ae7cc1ba1ef231d3e50cf157e227bd4202edb4d100c025a5"
+    "url": "https://github.com/zickfx/editkit-updates/releases/download/v2.0.7/EDITKIT-2.0.7.zip",
+    "bytes": 12756086,
+    "sha256": "033e182c966bb74238469f838127f7cf3c8d6fd8d830074de2227cc9252f563c"
   },
   "releaseNotes": {
-    "es": "TextIt anima tus textos. CaptionIt combina varias capas de audio y permite ajustar cada palabra con marcadores.",
-    "en": "Animate text with TextIt. CaptionIt combines audio layers and lets you time each word with markers.",
-    "pt-BR": "Anime textos com TextIt. O CaptionIt combina camadas de áudio e ajusta cada palavra com marcadores.",
-    "fr": "Animez vos textes avec TextIt. CaptionIt combine les calques audio et permet de caler chaque mot avec des repères.",
-    "de": "TextIt animiert Texte. CaptionIt kombiniert Audioebenen und steuert einzelne Wörter mit Marken.",
-    "it": "Anima il testo con TextIt. CaptionIt combina livelli audio e sincronizza ogni parola con i marcatori."
+    "es": "TextIt añade entrada y salida independientes. Controla claves con marcadores en una nueva función experimental.",
+    "en": "TextIt adds independent entrance and exit. Control keys with markers using a new experimental feature.",
+    "pt-BR": "TextIt adiciona entrada e saída independentes. Controle quadros-chave com marcadores em um recurso experimental.",
+    "fr": "TextIt ajoute des entrées et sorties indépendantes. Contrôlez les clés avec des repères grâce à une fonction expérimentale.",
+    "de": "TextIt bietet unabhängige Ein- und Ausblendungen. Steuere Keyframes mit Marken in einer experimentellen Funktion.",
+    "it": "TextIt aggiunge entrata e uscita indipendenti. Controlla le chiavi con i marcatori tramite una funzione sperimentale."
   },
   "releasePage": "https://zickfx.com/b/editkit/"
 }
